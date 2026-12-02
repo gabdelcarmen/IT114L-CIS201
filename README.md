@@ -1,1 +1,3 @@
-# IT114L-CIS201
+# Gab's repository for IT114L
+
+3rd yr Computer Science student
